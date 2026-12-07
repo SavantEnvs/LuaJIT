@@ -1,0 +1,9 @@
+project: savantenvs/LuaJIT
+target: fuzz_buffer_decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_buffer_decode/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_buffer_decode
+    libfuzzer: true
+    timeout: 10

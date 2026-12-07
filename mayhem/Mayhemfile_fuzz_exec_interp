@@ -1,0 +1,9 @@
+project: savantenvs/LuaJIT
+target: fuzz_exec_interp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_exec_interp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_exec_interp
+    libfuzzer: true
+    timeout: 10

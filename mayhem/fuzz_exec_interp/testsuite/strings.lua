@@ -1,0 +1,5 @@
+print(string.find("hello world", "o w"), string.match("key=value", "(%w+)=(%w+)"))
+print(string.gsub("abc abc", "b", "X"), ("%5.2f|%d|%s|%q"):format(3.14159, 42, "x", "a\nb"))
+print(string.format("%x %g", 255, 1e20), ("x"):rep(3, ","), string.byte("A"), #string.rep("ab", 5))
+print(string.find("THE (quick) fox", "%((%a+)%)"), string.match("  trim  ", "^%s*(.-)%s*$"))
+print(tonumber("0x10"), tonumber("1e2"), tonumber("z", 36), tonumber("  12  "), tonumber("1e"))

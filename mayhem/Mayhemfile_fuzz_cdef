@@ -1,0 +1,9 @@
+project: savantenvs/LuaJIT
+target: fuzz_cdef
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cdef/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cdef
+    libfuzzer: true
+    timeout: 10
